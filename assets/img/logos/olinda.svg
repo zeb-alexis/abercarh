@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 680 220"
+   width="680"
+   height="220"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="olinda.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3" />
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.65294118"
+     inkscape:cx="62.027027"
+     inkscape:cy="-192.20721"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g3" />
+  <g
+     fill="none"
+     stroke="#0f4a5c"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g3"
+     style="stroke:#000000;stroke-opacity:1">
+    <path
+       stroke-width="11"
+       d="M 88,62 C 52,65 32,96 38,128 C 44,158 78,166 112,154 C 145,142 158,108 146,82 C 134,58 104,58 76,68"
+       id="path1"
+       style="stroke:#000000;stroke-opacity:1" />
+    <path
+       fill="#0f4a5c"
+       stroke="none"
+       d="M 176,56 C 184,56 188,64 185,74 C 182,84 172,94 163,97 C 160,98 158,95 161,92 C 168,85 173,76 172,66 C 171,60 172,56 176,56 Z"
+       id="path2"
+       style="stroke:#000000;stroke-opacity:1;fill:#000000;fill-opacity:1" />
+    <path
+       stroke-width="11.5"
+       d="       M 254,48       C 232,76 212,115 212,140       C 212,156 226,160 246,152       C 264,144 278,128 286,114       C 280,132 278,148 286,155       C 295,162 316,154 334,136       C 330,146 328,154 328,157       C 344,142 364,126 378,126       C 390,126 392,138 388,150       C 385,159 396,162 414,154       C 428,148 442,138 452,130       C 434,136 422,148 426,158       C 430,167 452,164 472,148       C 488,135 496,118 486,112       C 474,106 446,120 432,138       M 524,52       C 502,84 484,122 484,146       C 484,160 498,162 518,152       C 534,144 548,134 558,126       C 540,134 528,148 532,158       C 536,166 556,162 576,146       C 590,134 598,118 588,112       C 576,106 550,120 536,138       M 588,116       C 582,134 578,150 584,158       C 589,164 600,162 612,155     "
+       id="path3"
+       style="stroke:#000000;stroke-opacity:1" />
+    <circle
+       cx="302"
+       cy="86"
+       r="7.5"
+       fill="#0f4a5c"
+       stroke="none"
+       id="circle3"
+       style="stroke:#000000;stroke-opacity:1;fill:#000000;fill-opacity:1" />
+  </g>
+</svg>

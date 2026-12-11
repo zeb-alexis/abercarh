@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 400 412"
+   width="400"
+   height="412"
+   version="1.1"
+   id="svg6"
+   sodipodi:docname="escudo_casm_bn.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.3850368"
+     inkscape:cx="-89.889307"
+     inkscape:cy="94.221321"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg6" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect11"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <clipPath
+       id="interior-escudo">
+      <path
+         d="M 200,56 C 228,56 254,48 278,34 L 368,96 C 368,236 306,318 200,374 C 94,318 32,236 32,96 L 122,34 C 146,48 172,56 200,56 Z"
+         id="path1" />
+    </clipPath>
+  </defs>
+  <path
+     fill="#000000"
+     d="M 200,32 C 232,32 260,22 284,4 L 392,80 C 392,248 322,342 200,406 C 78,342 8,248 8,80 L 116,4 C 140,22 168,32 200,32 Z"
+     id="path2" />
+  <path
+     fill="none"
+     stroke="#ffffff"
+     stroke-width="4"
+     d="M 200,48 C 230,48 257,39 281,23 L 376,90 C 376,242 311,328 200,386 C 89,328 24,242 24,90 L 119,23 C 143,39 170,48 200,48 Z"
+     id="path3" />
+  <g
+     clip-path="url(#interior-escudo)"
+     id="g6">
+    <rect
+       x="0"
+       y="0"
+       width="400"
+       height="412"
+       fill="#ffffff"
+       id="rect3" />
+    <rect
+       x="86"
+       y="30"
+       width="44"
+       height="350"
+       fill="#000000"
+       id="rect4" />
+    <rect
+       x="178"
+       y="30"
+       width="44"
+       height="350"
+       fill="#000000"
+       id="rect5" />
+    <rect
+       x="270"
+       y="30"
+       width="44"
+       height="350"
+       fill="#000000"
+       id="rect6" />
+  </g>
+  <path
+     fill="#000000"
+     d="m 28,120 h 344 l -9.79051,68.361 -323.869961,-0.61627 z"
+     id="path6"
+     inkscape:path-effect="#path-effect11"
+     inkscape:original-d="m 28,120 h 344 l -9.79051,68.361 -323.869961,-0.61627 z"
+     sodipodi:nodetypes="ccccc" />
+  <text
+     x="200"
+     y="173"
+     fill="#ffffff"
+     font-family="'Arial', 'Helvetica Neue', sans-serif"
+     font-weight="700"
+     font-size="56"
+     letter-spacing="4"
+     text-anchor="middle"
+     id="text6">C.A.S.M.</text>
+  <path
+     style="fill:none"
+     d="m 365.28625,185.32342 c 0.17017,-0.34036 0.85088,-0.85089 0.51053,-1.02107 -0.34036,-0.17017 -0.68071,1.36143 -0.51053,1.02107 0.34035,-0.68071 0.71197,-1.34667 1.02106,-2.04213 0.0346,-0.0778 -0.0602,-0.1951 0,-0.25527 0.0602,-0.0602 0.1951,0.0602 0.25527,0 0.13453,-0.13453 0.14972,-0.35222 0.25526,-0.51053 0.0668,-0.10012 0.25527,-0.13493 0.25527,-0.25527 0,-0.17017 -0.3902,-0.12033 -0.51053,0 -0.89076,0.89076 -0.96385,1.81324 -1.27633,3.0632 z"
+     id="path7" />
+  <path
+     style="fill:#ffffff"
+     d="m 364.77571,188.38662 c 0,-0.53054 0.0175,-0.27279 0.25527,-0.51054 0.26327,-0.2631 -0.008,-1.52375 0.25527,-1.78686 0.0602,-0.0602 0.19506,0.0602 0.25526,0 0.27673,-0.27673 1.22678,-4.39184 1.5316,-4.5948 z"
+     id="path8" />
+  <path
+     style="fill:#ffffff"
+     d="m 375.24164,95.980174 c 0,1.36142 0,1.36142 0,0 z"
+     id="path9" />
+  <path
+     style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-opacity:1"
+     d="m 416.85006,190.68401 -5.0379,11.11568"
+     id="path11" />
+</svg>
